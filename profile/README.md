@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Nectr-AI/nectr-ai-pr-review-agent/main/nectr-web/public/logo.png" alt="Nectr" width="80" />
+<img src="https://raw.githubusercontent.com/Nectr-AI/nectr-ai-pr-review-agent/main/nectr-web/public/assets/nectr-icon-72.svg" alt="Nectr" width="72" />
 
 # Nectr
 
